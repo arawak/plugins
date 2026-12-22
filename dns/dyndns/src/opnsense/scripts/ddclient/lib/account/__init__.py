@@ -74,7 +74,7 @@ class BaseAccount:
         return self._account
 
     @staticmethod
-    def match(account):
+    def match(account) -> bool:
         """ Does this account fit for the provided specification
         """
         return False
